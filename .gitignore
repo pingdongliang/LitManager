@@ -1,0 +1,17 @@
+# Python environments and build output
+env/
+build/
+dist/
+__pycache__/
+*.pyc
+
+# personal settings and working notes
+config.json
+HANDOFF.md
+_old/
+
+# Word add-in build output
+word/obj/
+word/bin/
+word/*.dll
+*.pdb

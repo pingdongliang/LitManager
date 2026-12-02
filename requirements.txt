@@ -1,0 +1,8 @@
+PySide6>=6.7
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+pymupdf>=1.24.3
+onnxruntime>=1.17
+tokenizers>=0.15
+numpy>=1.24

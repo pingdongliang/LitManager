@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# third-party citation engine: leave out of the GitHub language statistics
+litman/csl/citeproc.js linguist-vendored
